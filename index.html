@@ -1,0 +1,1254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BMW — Through Time | Retro Brutalist Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;700&family=IBM+Plex+Sans:wght@300;400;500;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- SCANLINES -->
+    <div class="scanlines" aria-hidden="true"></div>
+
+    <!-- LOADING SCREEN -->
+    <div id="loader">
+        <div class="loader-wordmark">BMW<span class="dot">.</span></div>
+        <div class="loader-sub">RETRO BRUTALIST ARCHIVE — SYSTEM INIT</div>
+        <div class="loader-bar-wrap">
+            <div class="loader-progress">
+                <div class="loader-fill" id="loaderFill"></div>
+            </div>
+            <div class="loader-meta">
+                <span>LOADING ARCHIVE</span>
+                <span id="loaderPct">0%</span>
+            </div>
+        </div>
+        <div class="loader-log" id="loaderLog">MOUNTING DATABASE...</div>
+    </div>
+
+    <!-- ARCHIVE SIDE PANEL -->
+    <aside class="arch-panel" id="archPanel" aria-label="Technical Archive">
+        <div class="ap-head">
+            <div class="ap-title">// TECH ARCHIVE</div>
+            <button class="ap-close" onclick="togglePanel()" aria-label="Close">×</button>
+        </div>
+        <div class="ap-body">
+            <div class="meta-block">
+                <div class="meta-head">ACTIVE SYSTEM RECORD</div>
+                <div class="meta-row"><span class="mk">ARCHIVE_ID</span><span class="mv a">BMW-DOC-1916</span></div>
+                <div class="meta-row"><span class="mk">FOUNDED</span><span class="mv">7 MAR 1916</span></div>
+                <div class="meta-row"><span class="mk">HQ</span><span class="mv">München, DE</span></div>
+                <div class="meta-row"><span class="mk">ERAS_INDEXED</span><span class="mv">05</span></div>
+                <div class="meta-row"><span class="mk">STATUS</span><span class="mv a">OPERATIONAL</span></div>
+            </div>
+            <div class="meta-block">
+                <div class="meta-head">FIRST ENGINE — IIIa</div>
+                <div class="meta-row"><span class="mk">TYPE</span><span class="mv">6-CYL INLINE</span></div>
+                <div class="meta-row"><span class="mk">DISPLACEMENT</span><span class="mv">19.1 L</span></div>
+                <div class="meta-row"><span class="mk">OUTPUT</span><span class="mv">185 HP</span></div>
+                <div class="meta-row"><span class="mk">ALT RECORD</span><span class="mv">9,760 M</span></div>
+                <div class="meta-row"><span class="mk">YEAR</span><span class="mv">1917</span></div>
+            </div>
+            <div class="meta-block">
+                <div class="meta-head">PRODUCTION — BY DECADE (×1000)</div>
+                <div class="mini-bars">
+                    <div class="mb-row"><span>1950s</span>
+                        <div class="mb-track">
+                            <div class="mb-fill" style="width:8%"></div>
+                        </div><span class="mb-v">12K</span>
+                    </div>
+                    <div class="mb-row"><span>1960s</span>
+                        <div class="mb-track">
+                            <div class="mb-fill" style="width:18%"></div>
+                        </div><span class="mb-v">87K</span>
+                    </div>
+                    <div class="mb-row"><span>1970s</span>
+                        <div class="mb-track">
+                            <div class="mb-fill" style="width:35%"></div>
+                        </div><span class="mb-v">340K</span>
+                    </div>
+                    <div class="mb-row"><span>1980s</span>
+                        <div class="mb-track">
+                            <div class="mb-fill" style="width:48%"></div>
+                        </div><span class="mb-v">460K</span>
+                    </div>
+                    <div class="mb-row"><span>1990s</span>
+                        <div class="mb-track">
+                            <div class="mb-fill" style="width:58%"></div>
+                        </div><span class="mb-v">550K</span>
+                    </div>
+                    <div class="mb-row"><span>2000s</span>
+                        <div class="mb-track">
+                            <div class="mb-fill" style="width:75%"></div>
+                        </div><span class="mb-v">1.1M</span>
+                    </div>
+                    <div class="mb-row"><span>2010s</span>
+                        <div class="mb-track">
+                            <div class="mb-fill" style="width:100%"></div>
+                        </div><span class="mb-v">2.1M</span>
+                    </div>
+                </div>
+            </div>
+            <div class="meta-block">
+                <div class="meta-head">MOTORSPORT RECORD</div>
+                <div class="meta-row"><span class="mk">WORLD TITLES</span><span class="mv a">31</span></div>
+                <div class="meta-row"><span class="mk">LE MANS WINS</span><span class="mv">4</span></div>
+                <div class="meta-row"><span class="mk">DTM TITLES</span><span class="mv">8</span></div>
+                <div class="meta-row"><span class="mk">RACE VICTORIES</span><span class="mv a">1,500+</span></div>
+            </div>
+            <div class="meta-block">
+                <div class="meta-head">CURRENT LINEUP</div>
+                <div class="meta-row"><span class="mk">SERIES</span><span class="mv">1 2 3 4 5 6 7 8</span></div>
+                <div class="meta-row"><span class="mk">SAV</span><span class="mv">X1–X7 XM</span></div>
+                <div class="meta-row"><span class="mk">ELECTRIC</span><span class="mv">i3 i4 i5 i7 iX</span></div>
+                <div class="meta-row"><span class="mk">M MODELS</span><span class="mv">M2 M3 M4 M5 M8</span></div>
+            </div>
+        </div>
+    </aside>
+    <button class="panel-toggle-btn" id="panelBtn" onclick="togglePanel()">ARCHIVE DATA</button>
+
+    <!-- MODEL DETAIL OVERLAY -->
+    <div class="model-overlay" id="modelOverlay">
+        <div class="mo-inner">
+            <div class="mo-head">
+                <div>
+                    <div class="mo-title" id="moTitle">MODEL</div>
+                    <div class="mo-year" id="moYear">YEAR</div>
+                </div>
+                <button class="mo-close" onclick="closeOverlay()">×</button>
+            </div>
+            <div class="mo-body" id="moBody"></div>
+        </div>
+    </div>
+
+    <!-- ═══ SYSTEM HEADER ═══ -->
+    <header class="sys-header">
+        <div class="hdr-brand">
+            <!-- BMW Roundel SVG -->
+            <svg class="roundel" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg"
+                aria-label="BMW Logo">
+                <circle cx="18" cy="18" r="17" stroke="#0b0b0b" stroke-width="2" fill="white" />
+                <circle cx="18" cy="18" r="12" stroke="#0b0b0b" stroke-width="1.5" fill="none" />
+                <path d="M18 6 A12 12 0 0 1 30 18 L18 18 Z" fill="#0b0b0b" />
+                <path d="M18 18 L30 18 A12 12 0 0 1 18 30 Z" fill="white" />
+                <path d="M6 18 A12 12 0 0 1 18 6 L18 18 Z" fill="white" />
+                <path d="M18 30 A12 12 0 0 1 6 18 L18 18 Z" fill="#0b0b0b" />
+                <circle cx="18" cy="18" r="12" stroke="#0b0b0b" stroke-width="1.5" fill="none" />
+            </svg>
+            <div class="brand-text">
+                <strong>BMW</strong>
+                <small>THROUGH TIME — ARCHIVE</small>
+            </div>
+        </div>
+        <nav class="hdr-nav" aria-label="Era navigation">
+            <a class="hdr-link active" href="#origins" onclick="setNav(this)">01 — Origins</a>
+            <a class="hdr-link" href="#motorsport" onclick="setNav(this)">02 — Motorsport</a>
+            <a class="hdr-link" href="#design" onclick="setNav(this)">03 — Design</a>
+            <a class="hdr-link" href="#performance" onclick="setNav(this)">04 — Performance</a>
+            <a class="hdr-link" href="#electric" onclick="setNav(this)">05 — Electric</a>
+        </nav>
+        <div class="hdr-status">
+            <div class="status-dot" aria-hidden="true"></div>
+            <div id="sysTime" aria-live="off"></div>
+        </div>
+    </header>
+
+    <!-- ═══ TICKER ═══ -->
+    <div class="ticker" aria-hidden="true">
+        <div class="ticker-inner">
+            <span class="accent">ARCHIVE BOOT</span>
+            <span>1916 — Rapp Motorenwerke reorganised as BMW</span>
+            <span>·</span>
+            <span>1917 — IIIa aero engine sets world altitude record: 9,760 m</span>
+            <span>·</span>
+            <span>1923 — R32 motorcycle debuts at Paris Motor Show</span>
+            <span>·</span>
+            <span>1936 — Type 328 dominates European sports car racing</span>
+            <span>·</span>
+            <span>1954 — 502 introduces V8 to post-war German market</span>
+            <span>·</span>
+            <span>1972 — BMW Motorsport GmbH founded, München</span>
+            <span>·</span>
+            <span>1978 — M1 mid-engine supercar enters production</span>
+            <span>·</span>
+            <span>1987 — E30 M3 wins 1,500+ international races</span>
+            <span>·</span>
+            <span>1999 — Z8 supercar unveiled, hand-assembled V8 roadster</span>
+            <span>·</span>
+            <span>2013 — i3 electric vehicle enters production, CFRP construction</span>
+            <span>·</span>
+            <span>2021 — iX flagship BEV: 630 km range, 5th-gen eDrive</span>
+            <span>·</span>
+            <span>2023 — XM: first standalone M model since M1, 748 HP hybrid</span>
+            <span>·</span>
+            <span class="accent">END OF RECORD — 108 YEARS DOCUMENTED</span>
+            <span>·</span>
+            <!-- repeat for seamless loop -->
+            <span class="accent">ARCHIVE BOOT</span>
+            <span>1916 — Rapp Motorenwerke reorganised as BMW</span>
+            <span>·</span>
+            <span>1917 — IIIa aero engine sets world altitude record: 9,760 m</span>
+            <span>·</span>
+            <span>1923 — R32 motorcycle debuts at Paris Motor Show</span>
+            <span>·</span>
+            <span>1936 — Type 328 dominates European sports car racing</span>
+            <span>·</span>
+            <span>1954 — 502 introduces V8 to post-war German market</span>
+            <span>·</span>
+            <span>1972 — BMW Motorsport GmbH founded, München</span>
+            <span>·</span>
+            <span>1978 — M1 mid-engine supercar enters production</span>
+            <span>·</span>
+            <span>1987 — E30 M3 wins 1,500+ international races</span>
+            <span>·</span>
+            <span>1999 — Z8 supercar unveiled, hand-assembled V8 roadster</span>
+            <span>·</span>
+            <span>2013 — i3 electric vehicle enters production, CFRP construction</span>
+            <span>·</span>
+            <span>2021 — iX flagship BEV: 630 km range, 5th-gen eDrive</span>
+            <span>·</span>
+            <span>2023 — XM: first standalone M model since M1, 748 HP hybrid</span>
+            <span>·</span>
+            <span class="accent">END OF RECORD — 108 YEARS DOCUMENTED</span>
+            <span>·</span>
+        </div>
+    </div>
+
+    <div class="page-body">
+
+        <!-- ═══════════════════════════════════════════
+     HERO
+═══════════════════════════════════════════ -->
+        <section class="hero" aria-label="Archive introduction">
+            <!-- LEFT -->
+            <div class="hero-left">
+                <div class="hero-left-top">
+                    <div>
+                        <div class="panel-label">ERA INDEX</div>
+                        <ul class="era-index" aria-label="Era list">
+                            <li class="active" onclick="scrollTo('#origins')"><span
+                                    class="ei-num">01</span><span>ORIGINS</span><span class="ei-yr">1916</span></li>
+                            <li onclick="scrollTo('#motorsport')"><span
+                                    class="ei-num">02</span><span>MOTORSPORT</span><span class="ei-yr">1936</span></li>
+                            <li onclick="scrollTo('#design')"><span class="ei-num">03</span><span>DESIGN
+                                    EVO.</span><span class="ei-yr">1960</span></li>
+                            <li onclick="scrollTo('#performance')"><span
+                                    class="ei-num">04</span><span>PERFORMANCE</span><span class="ei-yr">1978</span></li>
+                            <li onclick="scrollTo('#electric')"><span class="ei-num">05</span><span>ELECTRIC</span><span
+                                    class="ei-yr">2013</span></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <div class="panel-label">ARCHIVE STATS</div>
+                        <div class="sys-stats">
+                            <div class="sys-stat-row"><span>TOTAL ERAS</span><span>05</span></div>
+                            <div class="sys-stat-row"><span>MODELS DOC.</span><span>124</span></div>
+                            <div class="sys-stat-row"><span>YEARS SPAN</span><span
+                                    style="color:var(--accent-primary)">108 YRS</span></div>
+                            <div class="sys-stat-row"><span>DATA ENTRIES</span><span>2,847</span></div>
+                            <div class="sys-stat-row"><span>RACE VICTORIES</span><span>1,500+</span></div>
+                            <div class="sys-stat-row"><span>WORLD TITLES</span><span>31</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-left-foot">
+                    ARCHIVE SYS v4.7.2<br>
+                    BUILD — REV.1916<br>
+                    STATUS — OPERATIONAL<br>
+                    DATA — VERIFIED ✓
+                </div>
+            </div>
+
+            <!-- MAIN -->
+            <main>
+                <div style="height:100%;display:flex;flex-direction:column;justify-content:center;padding:56px;">
+                    <div class="hero-eyebrow">DIGITAL ARCHIVE — EST. 2024</div>
+                    <h1 class="hero-h1">THROUGH<br><em>TIME</em></h1>
+                    <p class="hero-desc">A retro brutalist digital archive documenting the mechanical evolution, design
+                        philosophy, and engineering legacy of Bayerische Motoren Werke — from aircraft engines to
+                        electric propulsion.</p>
+                    <div class="hero-actions">
+                        <a href="#origins" class="btn btn-dark">ENTER ARCHIVE <span>→</span></a>
+                        <button class="btn btn-outline" onclick="togglePanel()">TECH DATA</button>
+                    </div>
+                </div>
+            </main>
+
+            <!-- RIGHT KPI PANEL -->
+            <div class="hero-right">
+                <div class="rp-label">// KEY METRICS</div>
+                <div class="kpi">
+                    <div class="kpi-val">108<sub>YRS</sub></div>
+                    <div class="kpi-key">CONTINUOUS OPERATION</div>
+                </div>
+                <div class="kpi">
+                    <div class="kpi-val">2.5<sub>M+</sub></div>
+                    <div class="kpi-key">UNITS PER YEAR</div>
+                </div>
+                <div class="kpi">
+                    <div class="kpi-val">31</div>
+                    <div class="kpi-key">WORLD RACE TITLES</div>
+                </div>
+                <!-- Polar / Radar chart SVG -->
+                <div class="polar-chart-wrap">
+                    <div class="polar-label">// ERA SIGNIFICANCE PROFILE</div>
+                    <svg viewBox="0 0 180 180" width="100%" style="max-width:200px;display:block;margin:0 auto;"
+                        aria-label="Significance chart">
+                        <!-- grid rings -->
+                        <circle cx="90" cy="90" r="72" fill="none" stroke="rgba(255,255,255,.05)" stroke-width="1" />
+                        <circle cx="90" cy="90" r="54" fill="none" stroke="rgba(255,255,255,.05)" stroke-width="1" />
+                        <circle cx="90" cy="90" r="36" fill="none" stroke="rgba(255,255,255,.05)" stroke-width="1" />
+                        <circle cx="90" cy="90" r="18" fill="none" stroke="rgba(255,255,255,.05)" stroke-width="1" />
+                        <!-- axes — 5 axes for 5 eras -->
+                        <line x1="90" y1="90" x2="90" y2="18" stroke="rgba(255,255,255,.08)" stroke-width="1" />
+                        <line x1="90" y1="90" x2="158.4" y2="47.6" stroke="rgba(255,255,255,.08)" stroke-width="1" />
+                        <line x1="90" y1="90" x2="133.1" y2="152.3" stroke="rgba(255,255,255,.08)" stroke-width="1" />
+                        <line x1="90" y1="90" x2="46.9" y2="152.3" stroke="rgba(255,255,255,.08)" stroke-width="1" />
+                        <line x1="90" y1="90" x2="21.6" y2="47.6" stroke="rgba(255,255,255,.08)" stroke-width="1" />
+                        <!-- data polygon: Origins=0.5, Motorsport=0.9, Design=0.75, Performance=0.95, Electric=0.7 -->
+                        <polygon points="90,54 158.4,47.6 133.1,152.3 46.9,152.3 21.6,47.6" fill="rgba(28,105,212,.25)"
+                            stroke="var(--accent-primary)" stroke-width="1.5" opacity="0"
+                            style="animation:radarIn 1s 2.5s ease forwards" />
+                        <style>
+                            @keyframes radarIn {
+                                to {
+                                    opacity: 1;
+                                }
+                            }
+                        </style>
+                        <!-- data points -->
+                        <circle cx="90" cy="54" r="3" fill="var(--accent-primary)" opacity="0"
+                            style="animation:radarIn 1s 2.6s ease forwards" />
+                        <circle cx="158.4" cy="47.6" r="3" fill="var(--accent-primary)" opacity="0"
+                            style="animation:radarIn 1s 2.7s ease forwards" />
+                        <circle cx="133.1" cy="152.3" r="3" fill="var(--accent-primary)" opacity="0"
+                            style="animation:radarIn 1s 2.8s ease forwards" />
+                        <circle cx="46.9" cy="152.3" r="3" fill="var(--accent-primary)" opacity="0"
+                            style="animation:radarIn 1s 2.9s ease forwards" />
+                        <circle cx="21.6" cy="47.6" r="3" fill="var(--accent-primary)" opacity="0"
+                            style="animation:radarIn 1s 3.0s ease forwards" />
+                        <!-- labels -->
+                        <text x="90" y="13" text-anchor="middle" font-family="IBM Plex Mono" font-size="5"
+                            fill="#9e9e9e" letter-spacing="1">ORIGINS</text>
+                        <text x="168" y="47" text-anchor="start" font-family="IBM Plex Mono" font-size="5"
+                            fill="#9e9e9e" letter-spacing="1">MOTO.</text>
+                        <text x="140" y="164" text-anchor="middle" font-family="IBM Plex Mono" font-size="5"
+                            fill="#9e9e9e" letter-spacing="1">DESIGN</text>
+                        <text x="40" y="164" text-anchor="middle" font-family="IBM Plex Mono" font-size="5"
+                            fill="#9e9e9e" letter-spacing="1">PERF.</text>
+                        <text x="5" y="47" text-anchor="start" font-family="IBM Plex Mono" font-size="5" fill="#9e9e9e"
+                            letter-spacing="1">EV</text>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- HERO FOOTER -->
+            <div class="hero-foot">
+                <div class="hf-id">
+                    <span>DOC:</span><span>BMW-ARCHIVE-001</span>
+                    <span style="margin-left:auto">MÜNCHEN · 1916</span>
+                </div>
+                <div class="hf-scroll">
+                    <div class="scroll-hint">
+                        <div class="scroll-arrows"><s></s><s></s></div>
+                        SCROLL TO NAVIGATE ERAS
+                    </div>
+                    <div style="margin-left:auto;font-family:var(--font-mono);font-size:.6rem;color:var(--text-muted);">
+                        5 ERAS · 108 YEARS · 1 LEGACY</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══ TIMELINE NAV ═══ -->
+        <nav class="timeline-bar" aria-label="Era timeline">
+            <div class="tl-track">
+                <div class="tl-node active" onclick="tlClick(this,'#origins')">
+                    <div class="tl-yr">1916</div>
+                    <div class="tl-lbl">Origins</div>
+                </div>
+                <div class="tl-node" onclick="tlClick(this,'#origins')">
+                    <div class="tl-yr">1923</div>
+                    <div class="tl-lbl">R32 Motorcycle</div>
+                </div>
+                <div class="tl-node" onclick="tlClick(this,'#motorsport')">
+                    <div class="tl-yr">1936</div>
+                    <div class="tl-lbl">Type 328</div>
+                </div>
+                <div class="tl-node" onclick="tlClick(this,'#motorsport')">
+                    <div class="tl-yr">1954</div>
+                    <div class="tl-lbl">Post-War Return</div>
+                </div>
+                <div class="tl-node" onclick="tlClick(this,'#design')">
+                    <div class="tl-yr">1962</div>
+                    <div class="tl-lbl">Neue Klasse</div>
+                </div>
+                <div class="tl-node" onclick="tlClick(this,'#design')">
+                    <div class="tl-yr">1975</div>
+                    <div class="tl-lbl">3 Series Born</div>
+                </div>
+                <div class="tl-node" onclick="tlClick(this,'#performance')">
+                    <div class="tl-yr">1978</div>
+                    <div class="tl-lbl">M Division</div>
+                </div>
+                <div class="tl-node" onclick="tlClick(this,'#performance')">
+                    <div class="tl-yr">1987</div>
+                    <div class="tl-lbl">E30 M3</div>
+                </div>
+                <div class="tl-node" onclick="tlClick(this,'#performance')">
+                    <div class="tl-yr">1999</div>
+                    <div class="tl-lbl">Z8 Supercar</div>
+                </div>
+                <div class="tl-node" onclick="tlClick(this,'#electric')">
+                    <div class="tl-yr">2013</div>
+                    <div class="tl-lbl">i3 Electric</div>
+                </div>
+                <div class="tl-node" onclick="tlClick(this,'#electric')">
+                    <div class="tl-yr">2021</div>
+                    <div class="tl-lbl">iX Flagship</div>
+                </div>
+                <div class="tl-node" onclick="tlClick(this,'#electric')">
+                    <div class="tl-yr">2025</div>
+                    <div class="tl-lbl">Neue Klasse EV</div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- ═══════════════════════════════════════════
+     ERA 01 — ORIGINS
+═══════════════════════════════════════════ -->
+        <section class="era era-origins" id="origins">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="sh-num" style="color:var(--color-white-800)">01</div>
+                    <div class="sh-meta">
+                        <div class="sh-tag">// ERA ONE</div>
+                        <h2 class="sh-title">ORIGINS</h2>
+                    </div>
+                    <div class="sh-years"><strong>1916 — 1939</strong>FOUNDATION ERA</div>
+                </div>
+
+                <div class="origins-grid">
+                    <div class="origins-sidebar">
+                        <div class="spec-block reveal">
+                            <div class="spec-head">FOUNDING RECORD</div>
+                            <div class="spec-row"><span class="sk">FOUNDED</span><span class="sv">7 MAR 1916</span>
+                            </div>
+                            <div class="spec-row"><span class="sk">LOCATION</span><span class="sv">MÜNCHEN, DE</span>
+                            </div>
+                            <div class="spec-row"><span class="sk">PREDECESSOR</span><span class="sv">RAPP GmbH</span>
+                            </div>
+                            <div class="spec-row"><span class="sk">FIRST PRODUCT</span><span class="sv">IIIa
+                                    ENGINE</span></div>
+                        </div>
+                        <div class="spec-block reveal d1">
+                            <div class="spec-head">IIIa AIRCRAFT ENGINE — 1917</div>
+                            <div class="spec-row"><span class="sk">CONFIG</span><span class="sv">6-CYL INLINE</span>
+                            </div>
+                            <div class="spec-row"><span class="sk">DISPLACEMENT</span><span class="sv">19.1 L</span>
+                            </div>
+                            <div class="spec-row"><span class="sk">OUTPUT</span><span class="sv acc">185 HP</span></div>
+                            <div class="spec-row"><span class="sk">ALT RECORD</span><span class="sv acc">9,760 M</span>
+                            </div>
+                            <div class="spec-row"><span class="sk">COOLING</span><span class="sv">LIQUID</span></div>
+                        </div>
+                        <div class="spec-block reveal d2">
+                            <div class="spec-head">DIXI 3/15 — 1929</div>
+                            <div class="spec-row"><span class="sk">TYPE</span><span class="sv">4-CYL PETROL</span></div>
+                            <div class="spec-row"><span class="sk">OUTPUT</span><span class="sv">15 HP</span></div>
+                            <div class="spec-row"><span class="sk">WEIGHT</span><span class="sv">585 KG</span></div>
+                            <div class="spec-row"><span class="sk">TOP SPEED</span><span class="sv">75 KM/H</span></div>
+                        </div>
+                        <div class="spec-block reveal d3">
+                            <div class="spec-head">TYPE 328 — 1936</div>
+                            <div class="spec-row"><span class="sk">ENGINE</span><span class="sv">6-CYL INLINE</span>
+                            </div>
+                            <div class="spec-row"><span class="sk">OUTPUT</span><span class="sv acc">80 HP</span></div>
+                            <div class="spec-row"><span class="sk">WEIGHT</span><span class="sv">780 KG</span></div>
+                            <div class="spec-row"><span class="sk">TOP SPEED</span><span class="sv acc">193 KM/H</span>
+                            </div>
+                            <div class="spec-row"><span class="sk">RACE WINS</span><span class="sv">95+</span></div>
+                        </div>
+                    </div>
+
+                    <div class="origins-main">
+                        <div class="arc-card reveal">
+                            <div class="arc-tag">ARCHIVE ENTRY 001</div>
+                            <div class="arc-yr">1916</div>
+                            <h3 class="arc-title">BAYERISCHE MOTOREN WERKE</h3>
+                            <p class="arc-body">Born from the reorganization of Rapp Motorenwerke on March 7, 1916,
+                                BMW's earliest identity was forged not in automobiles but in the high-altitude
+                                performance demands of military aviation. The Type IIIa aero engine achieved a world
+                                altitude record of 9,760 metres, establishing a technical pedigree that would define the
+                                brand for over a century. The company's roundel — blue and white segments within a black
+                                ring — references the Bavarian state colours and, according to lore, the spinning
+                                propeller of an aircraft.</p>
+                        </div>
+
+                        <!-- SVG Blueprint Schematic -->
+                        <div class="blueprint-panel reveal d1">
+                            <div class="bp-grid"></div>
+                            <div class="bp-crosshair"></div>
+                            <div class="bp-content">
+                                <div class="bp-tag">// TECHNICAL SCHEMATIC — TYPE IIIa AERO ENGINE</div>
+                                <svg viewBox="0 0 280 120" width="280" style="display:block;margin:0 auto;"
+                                    aria-label="Engine schematic">
+                                    <!-- Engine block outline -->
+                                    <rect x="40" y="30" width="200" height="60" fill="none"
+                                        stroke="rgba(28,105,212,.65)" stroke-width="1.5" />
+                                    <!-- Cylinders -->
+                                    <rect x="54" y="15" width="22" height="30" fill="none" stroke="rgba(28,105,212,.5)"
+                                        stroke-width="1" />
+                                    <rect x="84" y="15" width="22" height="30" fill="none" stroke="rgba(28,105,212,.5)"
+                                        stroke-width="1" />
+                                    <rect x="114" y="15" width="22" height="30" fill="none" stroke="rgba(28,105,212,.5)"
+                                        stroke-width="1" />
+                                    <rect x="144" y="15" width="22" height="30" fill="none" stroke="rgba(28,105,212,.5)"
+                                        stroke-width="1" />
+                                    <rect x="174" y="15" width="22" height="30" fill="none" stroke="rgba(28,105,212,.5)"
+                                        stroke-width="1" />
+                                    <rect x="204" y="15" width="22" height="30" fill="none" stroke="rgba(28,105,212,.5)"
+                                        stroke-width="1" />
+                                    <!-- Crank -->
+                                    <line x1="40" y1="90" x2="240" y2="90" stroke="rgba(28,105,212,.75)"
+                                        stroke-width="2" />
+                                    <line x1="40" y1="90" x2="20" y2="90" stroke="rgba(28,105,212,.4)" stroke-width="1"
+                                        stroke-dasharray="4,3" />
+                                    <line x1="240" y1="90" x2="265" y2="90" stroke="rgba(28,105,212,.4)"
+                                        stroke-width="1" stroke-dasharray="4,3" />
+                                    <!-- Dimension lines -->
+                                    <line x1="40" y1="108" x2="240" y2="108" stroke="rgba(28,105,212,.3)"
+                                        stroke-width="1" />
+                                    <line x1="40" y1="104" x2="40" y2="112" stroke="rgba(28,105,212,.3)"
+                                        stroke-width="1" />
+                                    <line x1="240" y1="104" x2="240" y2="112" stroke="rgba(28,105,212,.3)"
+                                        stroke-width="1" />
+                                    <text x="140" y="116" text-anchor="middle" font-family="IBM Plex Mono" font-size="5"
+                                        fill="rgba(28,105,212,.65)">L: 1,240 MM</text>
+                                    <!-- Label -->
+                                    <text x="140" y="7" text-anchor="middle" font-family="IBM Plex Mono" font-size="5"
+                                        fill="rgba(28,105,212,.75)" letter-spacing="1">BMW TYPE IIIa — 6-CYLINDER
+                                        INLINE</text>
+                                </svg>
+                                <div class="bp-stats">
+                                    <div class="bp-stat">
+                                        <div class="bp-val">185</div>
+                                        <div class="bp-key">HP</div>
+                                    </div>
+                                    <div class="bp-stat">
+                                        <div class="bp-val">19.1L</div>
+                                        <div class="bp-key">DISP.</div>
+                                    </div>
+                                    <div class="bp-stat">
+                                        <div class="bp-val">9,760M</div>
+                                        <div class="bp-key">ALT REC.</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card-grid-2">
+                            <div class="arc-card reveal d2" style="cursor:pointer"
+                                onclick="openOverlay('R32 MOTORCYCLE','1923','<p style=\'font-family:var(--font-body);font-size:.85rem;color:var(--text-secondary);line-height:1.7;margin-bottom:16px;\'>The R32 debuted at the Paris Motor Show and introduced the horizontally-opposed twin-cylinder boxer engine paired with shaft drive — a configuration BMW still uses in its motorcycle division more than 100 years later. With 8.5 horsepower and a top speed of 95 km/h, it was not the fastest machine of its era, but it established BMW\'s core engineering philosophy: mechanical precision, longitudinal twin-cylinder engine, and shaft drive.</p><div class=\'spec-block\'><div class=\'spec-head\'>SPECIFICATIONS</div><div class=\'spec-row\'><span class=\'sk\'>ENGINE</span><span class=\'sv\'>BOXER TWIN</span></div><div class=\'spec-row\'><span class=\'sk\'>OUTPUT</span><span class=\'sv acc\'>8.5 HP</span></div><div class=\'spec-row\'><span class=\'sk\'>DRIVE</span><span class=\'sv\'>SHAFT</span></div><div class=\'spec-row\'><span class=\'sk\'>TOP SPEED</span><span class=\'sv\'>95 KM/H</span></div></div>')">
+                                <div class="arc-tag">MILESTONE</div>
+                                <div class="arc-yr" style="font-size:2.8rem">1923</div>
+                                <h3 class="arc-title" style="font-size:1.3rem">R32 MOTORCYCLE</h3>
+                                <p class="arc-body" style="font-size:.78rem">The R32 at Paris Motor Show introduced
+                                    BMW's horizontally-opposed twin and shaft drive — a configuration still used today.
+                                    <span
+                                        style="color:var(--accent-primary);font-family:var(--font-mono);font-size:.6rem;">↗
+                                        EXPAND</span></p>
+                            </div>
+                            <div class="arc-card reveal d3" style="cursor:pointer"
+                                onclick="openOverlay('TYPE 328','1936','<p style=\'font-family:var(--font-body);font-size:.85rem;color:var(--text-secondary);line-height:1.7;margin-bottom:16px;\'>The 328 is widely regarded as the finest sports car of its pre-war era. Its lightweight tubular spaceframe chassis, aerodynamic open body, and innovative hemispherical combustion chamber engine — which used a unique crossflow cylinder head design without the usual overhead camshaft — produced 80 horsepower from just two litres of displacement. It dominated the 1936 Tourist Trophy, the 1938 Mille Miglia and numerous other events.</p><div class=\'spec-block\'><div class=\'spec-head\'>SPECIFICATIONS</div><div class=\'spec-row\'><span class=\'sk\'>ENGINE</span><span class=\'sv\'>6-CYL INLINE</span></div><div class=\'spec-row\'><span class=\'sk\'>DISPLACEMENT</span><span class=\'sv\'>1,971 CC</span></div><div class=\'spec-row\'><span class=\'sk\'>OUTPUT</span><span class=\'sv acc\'>80 HP</span></div><div class=\'spec-row\'><span class=\'sk\'>WEIGHT</span><span class=\'sv\'>780 KG</span></div><div class=\'spec-row\'><span class=\'sk\'>TOP SPEED</span><span class=\'sv acc\'>193 KM/H</span></div><div class=\'spec-row\'><span class=\'sk\'>RACE WINS</span><span class=\'sv\'>95+</span></div></div>')">
+                                <div class="arc-tag">MILESTONE</div>
+                                <div class="arc-yr" style="font-size:2.8rem">1936</div>
+                                <h3 class="arc-title" style="font-size:1.3rem">TYPE 328</h3>
+                                <p class="arc-body" style="font-size:.78rem">The pre-war apex of BMW engineering — 80 HP
+                                    from 2 litres, aerodynamic body, 95+ race victories. <span
+                                        style="color:var(--accent-primary);font-family:var(--font-mono);font-size:.6rem;">↗
+                                        EXPAND</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════
+     ERA 02 — MOTORSPORT
+═══════════════════════════════════════════ -->
+        <section class="era era-motorsport" id="motorsport">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="sh-num">02</div>
+                    <div class="sh-meta">
+                        <div class="sh-tag">// ERA TWO</div>
+                        <h2 class="sh-title">MOTORSPORT EXPANSION</h2>
+                    </div>
+                    <div class="sh-years"><strong>1936 — 1992</strong>COMPETITION ERA</div>
+                </div>
+
+                <div class="race-grid reveal">
+                    <div class="race-card"
+                        onclick="openOverlay('TYPE 328 RACER','1936 — SPORTS RACER','<p style=\'font-family:var(--font-body);font-size:.85rem;color:var(--text-secondary);line-height:1.7;margin-bottom:16px;\'>The definitive pre-war racing BMW. Its aerodynamic body and innovative hemispherical combustion engine dominated European sports car racing throughout the late 1930s. The 328 won the 1938 Mille Miglia outright, finishing first overall against far larger-engined competitors. Its superior power-to-weight ratio and advanced chassis engineering set the template for post-war sports car design.</p><div class=\'spec-block\'><div class=\'spec-head\'>RACE SPECIFICATIONS</div><div class=\'spec-row\'><span class=\'sk\'>OUTPUT</span><span class=\'sv acc\'>80 HP</span></div><div class=\'spec-row\'><span class=\'sk\'>WEIGHT</span><span class=\'sv\'>780 KG</span></div><div class=\'spec-row\'><span class=\'sk\'>TOP SPEED</span><span class=\'sv acc\'>193 KM/H</span></div><div class=\'spec-row\'><span class=\'sk\'>KEY WIN</span><span class=\'sv\'>1938 MILLE MIGLIA</span></div></div>')">
+                        <div class="rc-num">328</div>
+                        <div class="rc-model">TYPE 328</div>
+                        <div class="rc-year">1936 — SPORTS RACER</div>
+                        <div class="rc-desc">The definitive pre-war BMW racer. Dominant across European sports car
+                            events throughout the late 1930s, including outright victory at the Mille Miglia.</div>
+                        <div class="rc-stats">
+                            <div class="rcs">
+                                <div class="rcs-v">80HP</div>
+                                <div class="rcs-k">Output</div>
+                            </div>
+                            <div class="rcs">
+                                <div class="rcs-v">780KG</div>
+                                <div class="rcs-k">Weight</div>
+                            </div>
+                            <div class="rcs">
+                                <div class="rcs-v">193KMH</div>
+                                <div class="rcs-k">Top Speed</div>
+                            </div>
+                            <div class="rcs">
+                                <div class="rcs-v">95+</div>
+                                <div class="rcs-k">Race Wins</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="race-card"
+                        onclick="openOverlay('M1 PROCAR','1978 — SUPERCAR','<p style=\'font-family:var(--font-body);font-size:.85rem;color:var(--text-secondary);line-height:1.7;margin-bottom:16px;\'>BMW\'s only purpose-built mid-engine supercar. Designed by Giorgetto Giugiaro with a chassis by Lamborghini and racing by Jochen Neerpasch, the M1 became the centrepiece of the M1 Procar Championship run alongside Formula 1 events in 1979–80. F1 drivers including Niki Lauda and Nelson Piquet raced identical M1 Procar machines before the main Grand Prix events.</p><div class=\'spec-block\'><div class=\'spec-head\'>SPECIFICATIONS</div><div class=\'spec-row\'><span class=\'sk\'>ENGINE</span><span class=\'sv\'>M88 3.5L I6</span></div><div class=\'spec-row\'><span class=\'sk\'>ROAD OUTPUT</span><span class=\'sv\'>277 HP</span></div><div class=\'spec-row\'><span class=\'sk\'>RACE OUTPUT</span><span class=\'sv acc\'>470 HP</span></div><div class=\'spec-row\'><span class=\'sk\'>WEIGHT</span><span class=\'sv\'>1,300 KG</span></div><div class=\'spec-row\'><span class=\'sk\'>0-100</span><span class=\'sv acc\'>5.6 SEC</span></div><div class=\'spec-row\'><span class=\'sk\'>UNITS BUILT</span><span class=\'sv\'>453</span></div></div>')">
+                        <div class="rc-num">M1</div>
+                        <div class="rc-model">M1 PROCAR</div>
+                        <div class="rc-year">1978 — SUPERCAR</div>
+                        <div class="rc-desc">BMW's only mid-engine supercar. The M1 Procar series ran alongside F1
+                            events in 1979–80, featuring F1 drivers including Lauda and Piquet.</div>
+                        <div class="rc-stats">
+                            <div class="rcs">
+                                <div class="rcs-v">470HP</div>
+                                <div class="rcs-k">Race Spec</div>
+                            </div>
+                            <div class="rcs">
+                                <div class="rcs-v">1,300KG</div>
+                                <div class="rcs-k">Weight</div>
+                            </div>
+                            <div class="rcs">
+                                <div class="rcs-v">260KMH</div>
+                                <div class="rcs-k">Top Speed</div>
+                            </div>
+                            <div class="rcs">
+                                <div class="rcs-v">453</div>
+                                <div class="rcs-k">Units Built</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="race-card"
+                        onclick="openOverlay('E30 M3','1987 — TOURING LEGEND','<p style=\'font-family:var(--font-body);font-size:.85rem;color:var(--text-secondary);line-height:1.7;margin-bottom:16px;\'>Born from DTM homologation regulations, the E30 M3 became the most successful touring car in history with over 1,500 international victories during its production run. Its high-revving 4-cylinder S14 engine, wide-arch body kit, and race-derived suspension made it equally formidable on road and track. It won the DTM championship four consecutive times from 1987 to 1990.</p><div class=\'spec-block\'><div class=\'spec-head\'>SPECIFICATIONS</div><div class=\'spec-row\'><span class=\'sk\'>ENGINE</span><span class=\'sv\'>S14 2.3L I4</span></div><div class=\'spec-row\'><span class=\'sk\'>OUTPUT</span><span class=\'sv acc\'>200 HP</span></div><div class=\'spec-row\'><span class=\'sk\'>WEIGHT</span><span class=\'sv\'>1,165 KG</span></div><div class=\'spec-row\'><span class=\'sk\'>0-100</span><span class=\'sv acc\'>6.7 SEC</span></div><div class=\'spec-row\'><span class=\'sk\'>TOP SPEED</span><span class=\'sv\'>235 KM/H</span></div><div class=\'spec-row\'><span class=\'sk\'>DTM TITLES</span><span class=\'sv acc\'>4 (1987–1990)</span></div><div class=\'spec-row\'><span class=\'sk\'>RACE WINS</span><span class=\'sv\'>1,500+</span></div></div>')">
+                        <div class="rc-num">M3</div>
+                        <div class="rc-model">E30 M3</div>
+                        <div class="rc-year">1987 — TOURING LEGEND</div>
+                        <div class="rc-desc">Born from DTM regulations. Over 1,500 international race victories. Four
+                            consecutive DTM championships 1987–1990. The most successful touring car in motorsport
+                            history.</div>
+                        <div class="rc-stats">
+                            <div class="rcs">
+                                <div class="rcs-v">200HP</div>
+                                <div class="rcs-k">Road Spec</div>
+                            </div>
+                            <div class="rcs">
+                                <div class="rcs-v">1,165KG</div>
+                                <div class="rcs-k">Weight</div>
+                            </div>
+                            <div class="rcs">
+                                <div class="rcs-v">235KMH</div>
+                                <div class="rcs-k">Top Speed</div>
+                            </div>
+                            <div class="rcs">
+                                <div class="rcs-v">1,500+</div>
+                                <div class="rcs-k">Race Wins</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="trophy-strip reveal d2">
+                    <div class="trophy-cell">
+                        <div class="trophy-val">31</div>
+                        <div class="trophy-key">World Titles</div>
+                    </div>
+                    <div class="trophy-cell">
+                        <div class="trophy-val">4</div>
+                        <div class="trophy-key">Le Mans Wins</div>
+                    </div>
+                    <div class="trophy-cell">
+                        <div class="trophy-val" style="color:var(--text-inverse)">1,500<span
+                                style="font-size:2rem;color:var(--accent-primary)">+</span></div>
+                        <div class="trophy-key">Race Victories</div>
+                    </div>
+                    <div class="trophy-cell">
+                        <div class="trophy-val" style="color:var(--text-inverse)">8</div>
+                        <div class="trophy-key">DTM Championships</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════
+     ERA 03 — DESIGN EVOLUTION
+═══════════════════════════════════════════ -->
+        <section class="era era-design" id="design">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="sh-num" style="color:var(--color-white-800)">03</div>
+                    <div class="sh-meta">
+                        <div class="sh-tag">// ERA THREE</div>
+                        <h2 class="sh-title">DESIGN EVOLUTION</h2>
+                    </div>
+                    <div class="sh-years"><strong>1960 — 2005</strong>FORM LANGUAGE ERA</div>
+                </div>
+
+                <div class="design-mosaic">
+                    <div class="dc span2 reveal"
+                        onclick="openOverlay('NEUE KLASSE','1962 — NEW CLASS','<p style=\'font-family:var(--font-body);font-size:.85rem;color:var(--text-secondary);line-height:1.7;margin-bottom:16px;\'>The Neue Klasse series of 1962 saved BMW from financial collapse and established the compact sports sedan formula that would define the brand for decades. Clean lines, driver-focused interiors, and high-revving overhead-cam engines created a new category. The 1500, 1600, 1800 and 2000 models formed the backbone of BMW\'s recovery and set the standard for European compact sport sedans. Without the Neue Klasse, BMW might have been absorbed by Daimler-Benz.</p><div class=\'spec-block\'><div class=\'spec-head\'>KEY MODELS</div><div class=\'spec-row\'><span class=\'sk\'>BMW 1500</span><span class=\'sv\'>80 HP / 1962</span></div><div class=\'spec-row\'><span class=\'sk\'>BMW 2000</span><span class=\'sv\'>100 HP / 1966</span></div><div class=\'spec-row\'><span class=\'sk\'>BMW 2002</span><span class=\'sv acc\'>130 HP / 1968</span></div></div>')">
+                        <div class="dc-head">
+                            <div class="dc-model">NEUE KLASSE — NEW CLASS</div>
+                            <div class="dc-decade">1962 ERA</div>
+                        </div>
+                        <div class="dc-body">
+                            <p class="dc-desc">The Neue Klasse series of 1962 saved BMW from financial collapse and
+                                established the compact sports sedan formula that would define the brand for decades.
+                                Clean lines, driver-focused interiors, and high-revving engines created a new category —
+                                the sports sedan. Without it, BMW might have been absorbed by Daimler-Benz. <span
+                                    style="color:var(--accent-primary);font-family:var(--font-mono);font-size:.6rem;">↗
+                                    EXPAND</span></p>
+                            <div class="tag-list">
+                                <div class="tag acc">COMPACT SEDAN</div>
+                                <div class="tag">DRIVER FOCUS</div>
+                                <div class="tag">COMPANY RESCUE</div>
+                                <div class="tag">1500–2002</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dc reveal d1"
+                        onclick="openOverlay('E21 — 3 SERIES','1975 — SPORT SEDAN','<p style=\'font-family:var(--font-body);font-size:.85rem;color:var(--text-secondary);line-height:1.7;margin-bottom:16px;\'>The 3 Series replaced the 2002 and codified BMW\'s philosophy: precise handling, lightweight construction, rear-wheel drive, sport-tuned. Over six generations it has become the best-selling premium sport sedan in history. The E30 generation introduced M3 motorsport DNA. The E36 and E46 are considered among the finest driver\'s cars ever built.</p>')">
+                        <div class="dc-head">
+                            <div class="dc-model">E21 — 3 SERIES</div>
+                            <div class="dc-decade">1975 ERA</div>
+                        </div>
+                        <div class="dc-body">
+                            <p class="dc-desc">Six generations. One philosophy: precise, lightweight, rear-wheel drive,
+                                sport-tuned. The world's best-selling premium sport sedan. <span
+                                    style="color:var(--accent-primary);font-family:var(--font-mono);font-size:.6rem;">↗
+                                    EXPAND</span></p>
+                            <div class="tag-list">
+                                <div class="tag acc">3 SERIES BIRTH</div>
+                                <div class="tag">RWD DOCTRINE</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dc reveal d1"
+                        onclick="openOverlay('E38 — 7 SERIES','1994 — LUXURY FLAGSHIP','<p style=\'font-family:var(--font-body);font-size:.85rem;color:var(--text-secondary);line-height:1.7;margin-bottom:16px;\'>The E38 7 Series became a benchmark in luxury engineering — the first production car with electronic stability control (DSC) as standard, ahead of legislation requiring it. The interior introduced early iDrive concepts. Its V12 engine produced 322 HP and propelled the 1,950 kg flagship to 250 km/h. Widely considered the pinnacle of analogue BMW luxury.</p><div class=\'spec-block\'><div class=\'spec-head\'>V12 SPECIFICATION</div><div class=\'spec-row\'><span class=\'sk\'>ENGINE</span><span class=\'sv\'>M73 5.4L V12</span></div><div class=\'spec-row\'><span class=\'sk\'>OUTPUT</span><span class=\'sv acc\'>322 HP</span></div><div class=\'spec-row\'><span class=\'sk\'>TORQUE</span><span class=\'sv\'>490 NM</span></div></div>')">
+                        <div class="dc-head">
+                            <div class="dc-model">E38 — 7 SERIES</div>
+                            <div class="dc-decade">1994 ERA</div>
+                        </div>
+                        <div class="dc-body">
+                            <p class="dc-desc">First production car with stability control standard. V12 flagship.
+                                Analogue luxury apex. <span
+                                    style="color:var(--accent-primary);font-family:var(--font-mono);font-size:.6rem;">↗
+                                    EXPAND</span></p>
+                            <div class="tag-list">
+                                <div class="tag acc">STABILITY CTRL</div>
+                                <div class="tag">V12</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dc reveal d2"
+                        onclick="openOverlay('Z8 — E52','1999 — HAND-BUILT SUPERCAR','<p style=\'font-family:var(--font-body);font-size:.85rem;color:var(--text-secondary);line-height:1.7;margin-bottom:16px;\'>Chris Bangle\'s retro-forward Z8 paid homage to the 507 roadster while housing the S62 V8 engine from the E39 M5. Every Z8 was hand-assembled in Munich in a dedicated facility. The aluminium spaceframe kept weight to 1,585 kg despite the large 4.9-litre V8. Just 5,703 units were produced between 2000 and 2003, making it an instant collector\'s car. It later appeared in the James Bond film "
+                        The World Is Not Enough."</p>
+                        <div class=\'spec-block\'>
+                            <div class=\'spec-head\'>SPECIFICATIONS</div>
+                            <div class=\'spec-row\'><span class=\'sk\'>ENGINE</span><span class=\'sv\'>S62 4.9L
+                                    V8</span></div>
+                            <div class=\'spec-row\'><span class=\'sk\'>OUTPUT</span><span class=\'sv acc\'>400 HP</span>
+                            </div>
+                            <div class=\'spec-row\'><span class=\'sk\'>0-100</span><span class=\'sv acc\'>4.7 SEC</span>
+                            </div>
+                            <div class=\'spec-row\'><span class=\'sk\'>TOP SPEED</span><span class=\'sv\'>250 KM/H
+                                    (LTD)</span></div>
+                            <div class=\'spec-row\'><span class=\'sk\'>UNITS BUILT</span><span class=\'sv\'>5,703</span>
+                            </div>
+                        </div>')">
+                        <div class="dc-head">
+                            <div class="dc-model">Z8 — E52</div>
+                            <div class="dc-decade">1999 ERA</div>
+                        </div>
+                        <div class="dc-body">
+                            <p class="dc-desc">Hand-built. V8 / 400 HP. 5,703 units. Retro-forward supercar designed by
+                                Chris Bangle. Aluminium spaceframe. <span
+                                    style="color:var(--accent-primary);font-family:var(--font-mono);font-size:.6rem;">↗
+                                    EXPAND</span></p>
+                            <div class="tag-list">
+                                <div class="tag acc">HAND BUILT</div>
+                                <div class="tag">5,703 UNITS</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dc reveal d2"
+                        onclick="openOverlay('E46 M3 CSL','2003 — LIGHTWEIGHT SPECIAL','<p style=\'font-family:var(--font-body);font-size:.85rem;color:var(--text-secondary);line-height:1.7;margin-bottom:16px;\'>The CSL (Coupé Sport Leichtbau) stripped 110 kg from the standard M3 via a carbon fibre reinforced plastic roof, boot lid, front splitter, engine cover, and door panels. The S54 engine was re-tuned to produce 360 HP. Fixed rear wing. No radio. No rear seats. Stripped headliner. A homologation special that became one of the most celebrated M cars ever built, with just 1,383 units produced.</p><div class=\'spec-block\'><div class=\'spec-head\'>SPECIFICATIONS</div><div class=\'spec-row\'><span class=\'sk\'>ENGINE</span><span class=\'sv\'>S54 3.2L I6</span></div><div class=\'spec-row\'><span class=\'sk\'>OUTPUT</span><span class=\'sv acc\'>360 HP</span></div><div class=\'spec-row\'><span class=\'sk\'>WEIGHT SAVING</span><span class=\'sv acc\'>-110 KG</span></div><div class=\'spec-row\'><span class=\'sk\'>0-100</span><span class=\'sv\'>4.9 SEC</span></div><div class=\'spec-row\'><span class=\'sk\'>UNITS BUILT</span><span class=\'sv\'>1,383</span></div></div>')">
+                        <div class="dc-head">
+                            <div class="dc-model">E46 M3 CSL</div>
+                            <div class="dc-decade">2003 ERA</div>
+                        </div>
+                        <div class="dc-body">
+                            <p class="dc-desc">−110 kg via carbon roof, boot lid, panels. 360 HP. No rear seats. 1,383
+                                units. The purist's M3. <span
+                                    style="color:var(--accent-primary);font-family:var(--font-mono);font-size:.6rem;">↗
+                                    EXPAND</span></p>
+                            <div class="tag-list">
+                                <div class="tag acc">CARBON ROOF</div>
+                                <div class="tag">-110KG</div>
+                                <div class="tag">1,383 UNITS</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════
+     ERA 04 — PERFORMANCE
+═══════════════════════════════════════════ -->
+        <section class="era era-performance" id="performance">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="sh-num" style="color:var(--color-white-800)">04</div>
+                    <div class="sh-meta">
+                        <div class="sh-tag">// ERA FOUR</div>
+                        <h2 class="sh-title">PERFORMANCE ENGINEERING</h2>
+                    </div>
+                    <div class="sh-years"><strong>1978 — 2024</strong>M-DIVISION ERA</div>
+                </div>
+
+                <div class="perf-layout">
+                    <div class="perf-main">
+                        <div class="kpi-grid reveal">
+                            <div class="kpi-cell">
+                                <div class="kpi-v">627<em>HP</em></div>
+                                <div class="kpi-k">M5 CS PEAK OUTPUT</div>
+                            </div>
+                            <div class="kpi-cell">
+                                <div class="kpi-v">3.0<em>S</em></div>
+                                <div class="kpi-k">0–100 KM/H</div>
+                            </div>
+                            <div class="kpi-cell">
+                                <div class="kpi-v">4.4<em>L</em></div>
+                                <div class="kpi-k">V8 BITURBO DISP.</div>
+                            </div>
+                            <div class="kpi-cell">
+                                <div class="kpi-v">750<em>NM</em></div>
+                                <div class="kpi-k">PEAK TORQUE</div>
+                            </div>
+                        </div>
+
+                        <div class="hp-chart reveal d1">
+                            <div class="hc-title">// M-DIVISION POWER PROGRESSION — FLAGSHIP MODELS</div>
+                            <div class="hc-rows">
+                                <div class="hc-row">
+                                    <div class="hc-meta"><span>M1 — 1978</span><span>277 HP</span></div>
+                                    <div class="hc-track">
+                                        <div class="hc-fill" style="width:37%"></div>
+                                    </div>
+                                </div>
+                                <div class="hc-row">
+                                    <div class="hc-meta"><span>E30 M3 — 1987</span><span>200 HP</span></div>
+                                    <div class="hc-track">
+                                        <div class="hc-fill" style="width:27%"></div>
+                                    </div>
+                                </div>
+                                <div class="hc-row">
+                                    <div class="hc-meta"><span>E36 M3 — 1992</span><span>286 HP</span></div>
+                                    <div class="hc-track">
+                                        <div class="hc-fill" style="width:38%"></div>
+                                    </div>
+                                </div>
+                                <div class="hc-row">
+                                    <div class="hc-meta"><span>E39 M5 — 1998</span><span>400 HP</span></div>
+                                    <div class="hc-track">
+                                        <div class="hc-fill" style="width:54%"></div>
+                                    </div>
+                                </div>
+                                <div class="hc-row">
+                                    <div class="hc-meta"><span>E92 M3 — 2007</span><span>420 HP</span></div>
+                                    <div class="hc-track">
+                                        <div class="hc-fill" style="width:56%"></div>
+                                    </div>
+                                </div>
+                                <div class="hc-row">
+                                    <div class="hc-meta"><span>F80 M3 — 2014</span><span>431 HP</span></div>
+                                    <div class="hc-track">
+                                        <div class="hc-fill" style="width:58%"></div>
+                                    </div>
+                                </div>
+                                <div class="hc-row">
+                                    <div class="hc-meta"><span>G80 M3 Comp — 2021</span><span>510 HP</span></div>
+                                    <div class="hc-track">
+                                        <div class="hc-fill" style="width:68%"></div>
+                                    </div>
+                                </div>
+                                <div class="hc-row">
+                                    <div class="hc-meta"><span>M5 CS — 2021</span><span>627 HP</span></div>
+                                    <div class="hc-track">
+                                        <div class="hc-fill" style="width:84%"></div>
+                                    </div>
+                                </div>
+                                <div class="hc-row">
+                                    <div class="hc-meta"><span>XM Label — 2023</span><span>748 HP</span></div>
+                                    <div class="hc-track">
+                                        <div class="hc-fill" style="width:100%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="perf-sidebar">
+                        <div class="model-card reveal"
+                            onclick="openOverlay('G80 M3 COMPETITION','2021 — SIXTH GENERATION','<p style=\'font-family:var(--font-body);font-size:.85rem;color:var(--text-secondary);line-height:1.7;margin-bottom:16px;\'>The G80 M3 Competition represents the sixth generation of the iconic sports sedan, featuring the twin-turbocharged S58 inline-6 engine producing 510 HP. For the first time in M3 history, all-wheel drive (M xDrive) became available alongside the traditional rear-wheel drive configuration. The controversial kidney grille design sparked widespread debate but the driving dynamics were universally praised.</p><div class=\'spec-block\'><div class=\'spec-head\'>SPECIFICATIONS</div><div class=\'spec-row\'><span class=\'sk\'>ENGINE</span><span class=\'sv\'>S58B30T0</span></div><div class=\'spec-row\'><span class=\'sk\'>CONFIG</span><span class=\'sv\'>I6 BITURBO</span></div><div class=\'spec-row\'><span class=\'sk\'>DISPLACEMENT</span><span class=\'sv\'>2,993 CC</span></div><div class=\'spec-row\'><span class=\'sk\'>OUTPUT</span><span class=\'sv acc\'>510 HP</span></div><div class=\'spec-row\'><span class=\'sk\'>TORQUE</span><span class=\'sv\'>650 NM</span></div><div class=\'spec-row\'><span class=\'sk\'>0-100</span><span class=\'sv acc\'>3.5 SEC (AWD)</span></div><div class=\'spec-row\'><span class=\'sk\'>V-MAX</span><span class=\'sv\'>290 KM/H</span></div></div>')">
+                            <div class="mc-head">
+                                <div class="mc-name">M3 — G80</div>
+                                <div class="mc-badge">2021</div>
+                            </div>
+                            <div class="mc-body">
+                                <p class="mc-desc">Sixth generation. Twin-turbo S58 straight-6. 510 HP. First M3 with
+                                    AWD option. Controversial grille, undisputed dynamics. <span
+                                        style="color:var(--accent-primary);font-family:var(--font-mono);font-size:.6rem;">↗
+                                        EXPAND</span></p>
+                                <div class="spec-block" style="margin-bottom:0">
+                                    <div class="spec-row"><span class="sk">ENGINE</span><span class="sv">S58B30T0</span>
+                                    </div>
+                                    <div class="spec-row"><span class="sk">OUTPUT</span><span class="sv acc">510
+                                            HP</span></div>
+                                    <div class="spec-row"><span class="sk">0-100</span><span class="sv acc">3.5
+                                            SEC</span></div>
+                                    <div class="spec-row"><span class="sk">V-MAX</span><span class="sv">290 KM/H</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="model-card reveal d1"
+                            onclick="openOverlay('M4 CSL','2022 — ULTIMATE COUPÉ','<p style=\'font-family:var(--font-body);font-size:.85rem;color:var(--text-secondary);line-height:1.7;margin-bottom:16px;\'>Limited to 1,000 units worldwide, the M4 CSL (Coupé Sport Leichtbau) strips the M4 Competition of rear seats, adds carbon fibre front and rear fascias, carbon roof, and a revised suspension with fixed dampers. The S58 engine is re-tuned to 550 HP. The result is the most track-focused M car since the E46 CSL of 2003.</p><div class=\'spec-block\'><div class=\'spec-head\'>SPECIFICATIONS</div><div class=\'spec-row\'><span class=\'sk\'>ENGINE</span><span class=\'sv\'>S58B30T0</span></div><div class=\'spec-row\'><span class=\'sk\'>OUTPUT</span><span class=\'sv acc\'>550 HP</span></div><div class=\'spec-row\'><span class=\'sk\'>TORQUE</span><span class=\'sv\'>650 NM</span></div><div class=\'spec-row\'><span class=\'sk\'>0-100</span><span class=\'sv acc\'>3.7 SEC</span></div><div class=\'spec-row\'><span class=\'sk\'>WEIGHT</span><span class=\'sv\'>1,625 KG</span></div><div class=\'spec-row\'><span class=\'sk\'>UNITS GLOBAL</span><span class=\'sv\'>1,000</span></div></div>')">
+                            <div class="mc-head">
+                                <div class="mc-name">M4 CSL</div>
+                                <div class="mc-badge">2022</div>
+                            </div>
+                            <div class="mc-body">
+                                <p class="mc-desc">1,000 units. Carbon everywhere. 550 HP. No rear seats. The most
+                                    focused M car since 2003 CSL. <span
+                                        style="color:var(--accent-primary);font-family:var(--font-mono);font-size:.6rem;">↗
+                                        EXPAND</span></p>
+                                <div class="spec-block" style="margin-bottom:0">
+                                    <div class="spec-row"><span class="sk">OUTPUT</span><span class="sv acc">550
+                                            HP</span></div>
+                                    <div class="spec-row"><span class="sk">0-100</span><span class="sv acc">3.7
+                                            SEC</span></div>
+                                    <div class="spec-row"><span class="sk">UNITS</span><span class="sv">1,000
+                                            GLOBAL</span></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="model-card reveal d2"
+                            onclick="openOverlay('M5 CS','2021 — PEAK PERFORMANCE','<p style=\'font-family:var(--font-body);font-size:.85rem;color:var(--text-secondary);line-height:1.7;margin-bottom:16px;\'>The M5 CS stands as the most powerful production BMW ever built at the time of its launch. The 4.4-litre twin-turbo V8 produces 627 HP and 750 Nm of torque. Lightweight measures including a carbon fibre roof, titanium exhaust, thinner glass, ceramic brakes, and the deletion of rear entertainment systems shed 70 kg versus the M5 Competition. Limited to a small production run, it is considered the ultimate expression of the F90 M5 platform.</p><div class=\'spec-block\'><div class=\'spec-head\'>SPECIFICATIONS</div><div class=\'spec-row\'><span class=\'sk\'>ENGINE</span><span class=\'sv\'>S63B44T4</span></div><div class=\'spec-row\'><span class=\'sk\'>CONFIG</span><span class=\'sv\'>V8 BITURBO</span></div><div class=\'spec-row\'><span class=\'sk\'>OUTPUT</span><span class=\'sv acc\'>627 HP</span></div><div class=\'spec-row\'><span class=\'sk\'>TORQUE</span><span class=\'sv acc\'>750 NM</span></div><div class=\'spec-row\'><span class=\'sk\'>0-100</span><span class=\'sv acc\'>3.0 SEC</span></div><div class=\'spec-row\'><span class=\'sk\'>V-MAX</span><span class=\'sv\'>305 KM/H</span></div></div>')">
+                            <div class="mc-head">
+                                <div class="mc-name">M5 CS</div>
+                                <div class="mc-badge">2021</div>
+                            </div>
+                            <div class="mc-body">
+                                <p class="mc-desc">627 HP. 750 Nm. Most powerful BMW ever at launch. V8 biturbo. 3.0 sec
+                                    0–100. <span
+                                        style="color:var(--accent-primary);font-family:var(--font-mono);font-size:.6rem;">↗
+                                        EXPAND</span></p>
+                                <div class="spec-block" style="margin-bottom:0">
+                                    <div class="spec-row"><span class="sk">OUTPUT</span><span class="sv acc">627
+                                            HP</span></div>
+                                    <div class="spec-row"><span class="sk">TORQUE</span><span class="sv acc">750
+                                            NM</span></div>
+                                    <div class="spec-row"><span class="sk">0-100</span><span class="sv acc">3.0
+                                            SEC</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══════════════════════════════════════════
+     ERA 05 — ELECTRIC
+═══════════════════════════════════════════ -->
+        <section class="era era-electric" id="electric">
+            <div class="container">
+                <div class="section-header reveal">
+                    <div class="sh-num">05</div>
+                    <div class="sh-meta">
+                        <div class="sh-tag">// ERA FIVE</div>
+                        <h2 class="sh-title">ELECTRIC TRANSITION</h2>
+                    </div>
+                    <div class="sh-years"><strong>2013 — PRESENT</strong>NEUE KLASSE ERA</div>
+                </div>
+
+                <div class="elec-grid">
+                    <div class="ec large reveal"
+                        onclick="openOverlay('BMW i3','2013 — FIRST PURPOSE-BUILT EV','<p style=\'font-family:var(--font-body);font-size:.85rem;color:var(--text-secondary);line-height:1.7;margin-bottom:16px;\'>The i3 launched BMW\'s electric sub-brand with radical construction methods. The LifeDrive architecture separated the vehicle into two modules: the Drive module (aluminium chassis with battery and drivetrain) and the Life module (passenger cell made entirely from CFRP — carbon fibre reinforced plastic). This made the i3 the first mass-produced car with a CFRP body structure, enabling it to be lightweight enough for adequate range despite early battery technology. It was manufactured at the Leipzig plant using 100% renewable energy.</p><div class=\'spec-block\'><div class=\'spec-head\'>SPECIFICATIONS</div><div class=\'spec-row\'><span class=\'sk\'>MOTOR</span><span class=\'sv\'>REAR SINGLE</span></div><div class=\'spec-row\'><span class=\'sk\'>OUTPUT</span><span class=\'sv acc\'>170 HP</span></div><div class=\'spec-row\'><span class=\'sk\'>TORQUE</span><span class=\'sv\'>250 NM</span></div><div class=\'spec-row\'><span class=\'sk\'>BATTERY</span><span class=\'sv acc\'>42.2 KWH (2018+)</span></div><div class=\'spec-row\'><span class=\'sk\'>RANGE</span><span class=\'sv\'>310 KM (WLTP)</span></div><div class=\'spec-row\'><span class=\'sk\'>BODY</span><span class=\'sv acc\'>CFRP LIFEDRIVE</span></div></div>')">
+                        <div class="ec-accent"></div>
+                        <div class="ec-model">i3 — THE PIONEER</div>
+                        <div class="ec-type">// 2013 — FIRST PURPOSE-BUILT EV</div>
+                        <p class="ec-desc">The i3 launched BMW's electric sub-brand with radical CFRP (carbon fibre
+                            reinforced plastic) LifeDrive construction — separating Life module (passenger cell) from
+                            Drive module (battery + motor). First mass-produced car with a full CFRP body structure,
+                            manufactured with 100% renewable energy at Leipzig. <span
+                                style="color:var(--accent-primary);font-family:var(--font-mono);font-size:.6rem;">↗
+                                EXPAND</span></p>
+                        <div class="ec-stat-row cols4">
+                            <div class="ec-stat">
+                                <div class="ec-sv">170</div>
+                                <div class="ec-sk">HP</div>
+                            </div>
+                            <div class="ec-stat">
+                                <div class="ec-sv" style="color:var(--text-inverse)">310</div>
+                                <div class="ec-sk">KM RANGE</div>
+                            </div>
+                            <div class="ec-stat">
+                                <div class="ec-sv" style="color:var(--text-inverse)">1,195</div>
+                                <div class="ec-sk">KG</div>
+                            </div>
+                            <div class="ec-stat">
+                                <div class="ec-sv" style="color:var(--text-inverse)">CFRP</div>
+                                <div class="ec-sk">BODY MATERIAL</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ec reveal d1"
+                        onclick="openOverlay('BMW iX xDrive60','2021 — TECHNOLOGY FLAGSHIP','<p style=\'font-family:var(--font-body);font-size:.85rem;color:var(--text-secondary);line-height:1.7;margin-bottom:16px;\'>The iX is BMW\'s most technologically advanced production vehicle. The fifth-generation eDrive system pairs two electric motors (front and rear) producing a combined 523 HP and 765 Nm. The 111.5 kWh gross battery (105.2 kWh net) offers up to 630 km of WLTP range and supports 200 kW DC fast charging, adding up to 150 km of range in 10 minutes. The interior features a recycled materials philosophy — cashmere from sheep raised in a specific climate, recycled fishing nets in carpet, and olive leaf tanning for leather.</p><div class=\'spec-block\'><div class=\'spec-head\'>SPECIFICATIONS</div><div class=\'spec-row\'><span class=\'sk\'>MOTORS</span><span class=\'sv\'>DUAL (F+R)</span></div><div class=\'spec-row\'><span class=\'sk\'>OUTPUT</span><span class=\'sv acc\'>523 HP</span></div><div class=\'spec-row\'><span class=\'sk\'>TORQUE</span><span class=\'sv\'>765 NM</span></div><div class=\'spec-row\'><span class=\'sk\'>BATTERY</span><span class=\'sv acc\'>111.5 KWH</span></div><div class=\'spec-row\'><span class=\'sk\'>RANGE</span><span class=\'sv acc\'>630 KM WLTP</span></div><div class=\'spec-row\'><span class=\'sk\'>CHARGE SPEED</span><span class=\'sv\'>200 KW DC</span></div></div>')">
+                        <div class="ec-accent"></div>
+                        <div class="ec-model">iX</div>
+                        <div class="ec-type">// 2021 — TECHNOLOGY FLAGSHIP</div>
+                        <p class="ec-desc">5th-gen eDrive. 111.5 kWh battery. 630 km range. 200 kW fast charging. A
+                            rolling laboratory for BMW's next decade. <span
+                                style="color:var(--accent-primary);font-family:var(--font-mono);font-size:.6rem;">↗
+                                EXPAND</span></p>
+                        <div class="battery-prog">
+                            <div class="bp-row">
+                                <div class="bp-meta"><span>i3 — 2013</span><span>22 kWh</span></div>
+                                <div class="bp-track">
+                                    <div class="bp-bar" style="width:20%"></div>
+                                </div>
+                            </div>
+                            <div class="bp-row">
+                                <div class="bp-meta"><span>i4 — 2021</span><span>83.9 kWh</span></div>
+                                <div class="bp-track">
+                                    <div class="bp-bar" style="width:75%"></div>
+                                </div>
+                            </div>
+                            <div class="bp-row">
+                                <div class="bp-meta"><span>iX xDrive60 — 2021</span><span>111.5 kWh</span></div>
+                                <div class="bp-track">
+                                    <div class="bp-bar" style="width:100%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ec reveal d1"
+                        onclick="openOverlay('BMW XM','2023 — HIGH-PERFORMANCE HYBRID','<p style=\'font-family:var(--font-body);font-size:.85rem;color:var(--text-secondary);line-height:1.7;margin-bottom:16px;\'>The XM is BMW M\'s first standalone model since the original M1 of 1978 — a distinction that underscores its significance. A plug-in hybrid pairing a V8 with an electric motor, the standard XM produces 653 HP; the limited XM Label Red produces 748 HP and 1,000 Nm. The distinctive design — penned under the direction of Domagoj Dukec — drew strong reactions but represents a deliberate step toward a more expressive M identity for the electric era.</p><div class=\'spec-block\'><div class=\'spec-head\'>SPECIFICATIONS — LABEL RED</div><div class=\'spec-row\'><span class=\'sk\'>ENGINE</span><span class=\'sv\'>V8 + ELECTRIC</span></div><div class=\'spec-row\'><span class=\'sk\'>OUTPUT</span><span class=\'sv acc\'>748 HP COMBINED</span></div><div class=\'spec-row\'><span class=\'sk\'>TORQUE</span><span class=\'sv acc\'>1,000 NM</span></div><div class=\'spec-row\'><span class=\'sk\'>0-100</span><span class=\'sv\'>3.8 SEC</span></div><div class=\'spec-row\'><span class=\'sk\'>EV RANGE</span><span class=\'sv\'>80 KM WLTP</span></div></div>')">
+                        <div class="ec-accent"></div>
+                        <div class="ec-model">XM</div>
+                        <div class="ec-type">// 2023 — M STANDALONE HYBRID</div>
+                        <p class="ec-desc">First standalone M model since M1 / 1978. V8 + electric. 748 HP combined.
+                            1,000 Nm. BMW M's flagship for the transition era. <span
+                                style="color:var(--accent-primary);font-family:var(--font-mono);font-size:.6rem;">↗
+                                EXPAND</span></p>
+                        <div class="ec-stat-row cols2">
+                            <div class="ec-stat">
+                                <div class="ec-sv">748</div>
+                                <div class="ec-sk">HP COMBINED</div>
+                            </div>
+                            <div class="ec-stat">
+                                <div class="ec-sv" style="color:var(--text-inverse)">1,000</div>
+                                <div class="ec-sk">NM TORQUE</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ec reveal d2">
+                        <div class="ec-accent"></div>
+                        <div class="ec-model">NEUE KLASSE</div>
+                        <div class="ec-type">// 2025 — NEXT GENERATION PLATFORM</div>
+                        <p class="ec-desc">A new platform from the ground up — 6th-generation eDrive, round cell battery
+                            format, bidirectional charging, AI-native cockpit. BMW's next chapter begins here.</p>
+                        <div class="terminal-block">
+                            <div class="tb-head">// SYSTEM STATUS</div>
+                            <div class="tb-line">PLATFORM......<span>NEUE KLASSE GEN-1</span></div>
+                            <div class="tb-line">BATTERY........<span>ROUND CELL FORMAT</span></div>
+                            <div class="tb-line">CHARGE.........<span>DC 350 KW TARGET</span></div>
+                            <div class="tb-line">RANGE..........<span>750+ KM TARGET</span></div>
+                            <div class="tb-line">STATUS.........<span>IN PRODUCTION 2025</span></div>
+                            <div class="tb-line">FIRST MODEL....<span>iX3 — DEBRECEN, HU</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══ FOOTER ═══ -->
+        <footer class="site-footer">
+            <div class="footer-grid">
+                <div class="fc">
+                    <div class="fc-brand">BMW</div>
+                    <div class="fc-brand-sub">THROUGH TIME ARCHIVE</div>
+                    <p class="fc-desc">A digital archive preserving the mechanical, aesthetic, and engineering heritage
+                        of Bayerische Motoren Werke — from aircraft engine manufacture in 1916 to electric propulsion in
+                        the present day.</p>
+                </div>
+                <div class="fc">
+                    <div class="fc-title">ERA INDEX</div>
+                    <ul class="fc-links">
+                        <li><a href="#origins">01 — Origins / 1916</a></li>
+                        <li><a href="#motorsport">02 — Motorsport Expansion</a></li>
+                        <li><a href="#design">03 — Design Evolution</a></li>
+                        <li><a href="#performance">04 — Performance Engineering</a></li>
+                        <li><a href="#electric">05 — Electric Transition</a></li>
+                    </ul>
+                </div>
+                <div class="fc">
+                    <div class="fc-title">ARCHIVE DATA</div>
+                    <ul class="fc-links">
+                        <li><a href="#">Technical Specifications</a></li>
+                        <li><a href="#">Race History Records</a></li>
+                        <li><a href="#">Production Statistics</a></li>
+                        <li><a href="#">Engineering Documents</a></li>
+                        <li><a href="#">Design Language Index</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-base">
+                <div class="fb-legal">© 2024 BMW ARCHIVE PROJECT — DIGITAL HERITAGE SYSTEM — NON-COMMERCIAL EDUCATIONAL
+                    ARCHIVE</div>
+                <div class="fb-ver">SYS <span>v4.7.2</span> — BUILD <span>REV.1916</span></div>
+            </div>
+        </footer>
+
+    </div><!-- end .page-body -->
+
+    <script>
+        /* ── LOADING ── */
+        (function () {
+            const fill = document.getElementById('loaderFill');
+            const pctEl = document.getElementById('loaderPct');
+            const logEl = document.getElementById('loaderLog');
+            const loader = document.getElementById('loader');
+            const logs = ['MOUNTING DATABASE...', 'INDEXING ERAS...', 'LOADING SCHEMATICS...', 'VERIFYING DATA...', 'BOOT COMPLETE'];
+            let p = 0, li = 0;
+            fill.style.width = '100%';
+            const int = setInterval(() => {
+                p = Math.min(p + Math.random() * 7 + 3, 100);
+                pctEl.textContent = Math.floor(p) + '%';
+                if (Math.floor(p) % 20 === 0 && li < logs.length) { logEl.textContent = logs[li++]; }
+                if (p >= 100) {
+                    clearInterval(int);
+                    pctEl.textContent = '100%';
+                    logEl.textContent = 'BOOT COMPLETE ✓';
+                    setTimeout(() => { loader.classList.add('done'); }, 600);
+                }
+            }, 70);
+        })();
+
+        /* ── CLOCK ── */
+        function tick() {
+            const n = new Date();
+            const pad = v => String(v).padStart(2, '0');
+            document.getElementById('sysTime').textContent = `${pad(n.getHours())}:${pad(n.getMinutes())}:${pad(n.getSeconds())}`;
+        }
+        tick(); setInterval(tick, 1000);
+
+        /* ── PANEL ── */
+        function togglePanel() {
+            const p = document.getElementById('archPanel');
+            const b = document.getElementById('panelBtn');
+            p.classList.toggle('open');
+            b.textContent = p.classList.contains('open') ? 'CLOSE ×' : 'ARCHIVE DATA';
+        }
+
+        /* ── SCROLL UTIL ── */
+        function scrollTo(sel) {
+            const el = document.querySelector(sel);
+            if (el) el.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        /* ── TIMELINE CLICK ── */
+        function tlClick(node, target) {
+            document.querySelectorAll('.tl-node').forEach(n => n.classList.remove('active'));
+            node.classList.add('active');
+            if (target) scrollTo(target);
+        }
+
+        /* ── NAV ── */
+        function setNav(link) {
+            document.querySelectorAll('.hdr-link').forEach(l => l.classList.remove('active'));
+            link.classList.add('active');
+        }
+
+        /* ── SCROLL SPY ── */
+        const eras = ['origins', 'motorsport', 'design', 'performance', 'electric'];
+        const navLinks = document.querySelectorAll('.hdr-link');
+        const spyObs = new IntersectionObserver((entries) => {
+            entries.forEach(e => {
+                if (e.isIntersecting) {
+                    const id = e.target.id;
+                    navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + id));
+                }
+            });
+        }, { threshold: 0.25 });
+        eras.forEach(id => { const el = document.getElementById(id); if (el) spyObs.observe(el); });
+
+        /* ── REVEAL ON SCROLL ── */
+        const revObs = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+        }, { threshold: 0.07, rootMargin: '0px 0px -30px 0px' });
+        document.querySelectorAll('.reveal').forEach(el => revObs.observe(el));
+
+        /* ── MODEL DETAIL OVERLAY ── */
+        function openOverlay(title, year, bodyHtml) {
+            document.getElementById('moTitle').textContent = title;
+            document.getElementById('moYear').textContent = year;
+            document.getElementById('moBody').innerHTML = bodyHtml;
+            document.getElementById('modelOverlay').classList.add('open');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeOverlay() {
+            document.getElementById('modelOverlay').classList.remove('open');
+            document.body.style.overflow = '';
+        }
+        document.getElementById('modelOverlay').addEventListener('click', function (e) {
+            if (e.target === this) closeOverlay();
+        });
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') closeOverlay(); });
+    </script>
+</body>
+
+</html>
