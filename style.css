@@ -2159,6 +2159,70 @@
         }
 
         /* ═══════════════════════════════════════════════
+   CAR BLUEPRINT PANELS
+═══════════════════════════════════════════════ */
+        .car-blueprint {
+            margin: 32px 0;
+            border: 1px solid var(--color-blue-800);
+            background: var(--color-blue-900);
+            position: relative;
+            overflow: hidden;
+            padding: 20px 16px 14px;
+        }
+
+        .car-blueprint::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image: linear-gradient(rgba(28, 105, 212, .05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(28, 105, 212, .05) 1px, transparent 1px);
+            background-size: 30px 30px;
+            pointer-events: none;
+        }
+
+        .cbp-tag {
+            font-family: var(--font-mono);
+            font-size: .55rem;
+            color: var(--accent-primary);
+            letter-spacing: .2em;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .car-blueprint.light {
+            background: var(--color-white-800);
+            border: 1px solid var(--color-chrome);
+        }
+
+        .car-blueprint.light::before {
+            background-image: linear-gradient(rgba(28, 105, 212, .04) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(28, 105, 212, .04) 1px, transparent 1px);
+        }
+
+        .car-blueprint svg {
+            display: block;
+            width: 100%;
+            height: auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .cbp-line {
+            stroke-dasharray: 3000;
+            stroke-dashoffset: 3000;
+            transition: stroke-dashoffset 2.5s cubic-bezier(.4, 0, .2, 1);
+        }
+
+        .car-blueprint.visible .cbp-line {
+            stroke-dashoffset: 0;
+        }
+
+        /* ═══════════════════════════════════════════════
    RESPONSIVE
 ═══════════════════════════════════════════════ */
         @media(max-width:960px) {
